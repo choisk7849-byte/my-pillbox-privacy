@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>내 약통 개인정보처리방침 · My Pillbox Privacy Policy</title>
+<meta name="description" content="내 약통(My Pillbox) 앱의 개인정보처리방침. 입력한 약·복용 정보는 기기 안에만 저장되며 개발자 서버로 전송되지 않습니다." />
+<meta name="robots" content="index,follow" />
+<meta name="theme-color" content="#FBEEDD" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="내 약통 개인정보처리방침" />
+<meta property="og:description" content="내 약통(My Pillbox) 앱의 개인정보처리방침. 입력한 약·복용 정보는 기기 안에만 저장되며 개발자 서버로 전송되지 않습니다." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2326B8AD'/%3E%3Cg transform='rotate(-35 16 16)'%3E%3Crect x='6' y='11' width='20' height='10' rx='5' fill='%23fff'/%3E%3Cpath d='M16 11h5a5 5 0 0 1 0 10h-5z' fill='%23FBEEDD'/%3E%3C/g%3E%3C/svg%3E" />
+<style>
+  :root{
+    --cream:#FBF7EF;
+    --cream-2:#FBEEDD;
+    --card:#FFFFFF;
+    --ink:#1B2622;
+    --ink-2:#45544F;
+    --muted:#7B8A84;
+    --mint:#26B8AD;
+    --mint-deep:#17857D;
+    --green:#2F6B4F;
+    --line:#E8E2D5;
+    --line-soft:#F0EBE0;
+    --shadow:0 1px 2px rgba(24,40,36,.04), 0 8px 24px -12px rgba(24,40,36,.16);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--mint-deep);text-underline-offset:2px;}
+  a:hover{color:var(--green);}
+
+  /* ── top bar ─────────────────────────────── */
+  .topbar{
+    position:sticky;top:0;z-index:20;
+    background:rgba(251,247,239,.88);
+    -webkit-backdrop-filter:saturate(160%) blur(12px);
+    backdrop-filter:saturate(160%) blur(12px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .topbar-inner{
+    max-width:820px;margin:0 auto;
+    padding:12px 20px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;min-width:0;}
+  .brand-mark{
+    width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+    background:linear-gradient(145deg,#2FC9BD,#1B9E95);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 10px -4px rgba(38,184,173,.7);
+  }
+  .brand-mark svg{width:22px;height:22px;display:block;}
+  .brand-name{font-size:15px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .brand-sub{font-size:11.5px;color:var(--muted);font-weight:500;letter-spacing:0;}
+
+  .lang{
+    margin-left:auto;display:flex;gap:2px;padding:3px;
+    background:#EFE9DC;border-radius:999px;flex:0 0 auto;
+  }
+  .lang button{
+    appearance:none;border:0;background:transparent;
+    font:inherit;font-size:12.5px;font-weight:700;letter-spacing:0.02em;
+    color:#7C8A84;padding:6px 13px;border-radius:999px;
+    cursor:pointer;transition:background .18s ease,color .18s ease,box-shadow .18s ease;
+  }
+  .lang button[aria-pressed="true"]{
+    background:#fff;color:var(--green);
+    box-shadow:0 1px 2px rgba(24,40,36,.10);
+  }
+  .lang button:focus-visible{outline:2px solid var(--mint);outline-offset:2px;}
+
+  /* ── layout ──────────────────────────────── */
+  main{max-width:820px;margin:0 auto;padding:0 20px 72px;}
+
+  .hero{padding:36px 0 8px;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+    color:var(--mint-deep);background:rgba(38,184,173,.10);
+    border:1px solid rgba(38,184,173,.22);
+    padding:5px 11px;border-radius:999px;
+  }
+  h1{
+    font-size:clamp(26px,5.4vw,36px);line-height:1.32;
+    letter-spacing:-0.035em;font-weight:800;margin:16px 0 10px;
+  }
+  .meta{
+    display:flex;flex-wrap:wrap;gap:8px 16px;
+    font-size:13.5px;color:var(--muted);margin:0 0 22px;
+  }
+  .meta b{color:var(--ink-2);font-weight:600;}
+  .lead{
+    font-size:16.5px;color:var(--ink-2);margin:0;
+    padding-left:14px;border-left:3px solid var(--mint);
+  }
+
+  .cards{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;margin:26px 0 8px;
+  }
+  .kcard{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:16px 16px 15px;
+    box-shadow:var(--shadow);
+  }
+  .kcard .kicon{
+    width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+    background:rgba(38,184,173,.12);margin-bottom:9px;
+  }
+  .kcard .kicon svg{width:16px;height:16px;}
+  .kcard h3{margin:0 0 3px;font-size:14.5px;font-weight:700;letter-spacing:-0.02em;}
+  .kcard p{margin:0;font-size:12.8px;line-height:1.6;color:var(--muted);}
+
+  section{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:24px 22px;
+    margin-top:16px;
+    box-shadow:var(--shadow);
+  }
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;}
+  .num{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    min-width:24px;height:24px;padding:0 6px;border-radius:8px;
+    background:rgba(47,107,79,.09);color:var(--green);
+    font-size:12px;font-weight:800;letter-spacing:0;position:relative;top:-1px;
+  }
+  h2{font-size:18px;line-height:1.45;font-weight:750;letter-spacing:-0.03em;margin:0;}
+  section p{margin:0 0 12px;color:var(--ink-2);font-size:15px;}
+  section p:last-child{margin-bottom:0;}
+  section ul{margin:0 0 12px;padding-left:0;list-style:none;}
+  section ul:last-child{margin-bottom:0;}
+  section li{
+    position:relative;padding-left:18px;margin-bottom:7px;
+    color:var(--ink-2);font-size:15px;line-height:1.7;
+  }
+  section li:last-child{margin-bottom:0;}
+  section li::before{
+    content:"";position:absolute;left:4px;top:.72em;
+    width:5px;height:5px;border-radius:50%;background:var(--mint);
+  }
+  section li.no::before{
+    content:"✕";background:none;width:auto;height:auto;top:0;left:0;
+    font-size:11px;font-weight:700;color:#C2B9A6;
+  }
+  section li.no{padding-left:20px;}
+  strong{color:var(--ink);font-weight:700;}
+
+  .table-wrap{margin:6px 0 14px;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line);}
+  table{width:100%;border-collapse:collapse;font-size:14px;min-width:440px;}
+  caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--muted);padding:0 0 8px;}
+  th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft);}
+  th{background:#F7F3EA;font-weight:700;font-size:12.8px;color:var(--ink-2);letter-spacing:-0.01em;white-space:nowrap;}
+  tr:last-child td{border-bottom:0;}
+  td.who{font-weight:600;color:var(--ink);white-space:nowrap;}
+  td .sub{display:block;color:var(--muted);font-size:12.5px;margin-top:2px;}
+
+  .note{
+    background:linear-gradient(180deg,#F4FBF9,#F7FCFB);
+    border:1px solid rgba(38,184,173,.24);
+    border-radius:14px;padding:14px 16px;margin:14px 0 0;
+  }
+  .note p{margin:0;font-size:14px;color:#265C55;}
+  .warn{
+    background:#FDF7EC;border:1px solid #F0DFC0;
+    border-radius:14px;padding:14px 16px;margin:14px 0 0;
+  }
+  .warn p{margin:0;font-size:14px;color:#6B5326;}
+
+  .contact{
+    display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;
+  }
+  .contact a{
+    display:inline-flex;align-items:center;gap:7px;
+    text-decoration:none;font-size:14px;font-weight:650;
+    background:#F5F1E7;border:1px solid var(--line);
+    color:var(--ink-2);padding:9px 14px;border-radius:999px;
+    transition:background .18s ease,border-color .18s ease;
+    word-break:break-all;
+  }
+  .contact a:hover{background:#EEF8F6;border-color:rgba(38,184,173,.4);}
+  .contact a svg{width:15px;height:15px;flex:0 0 15px;}
+
+  footer{
+    max-width:820px;margin:0 auto;padding:8px 20px 56px;
+    color:var(--muted);font-size:12.5px;
+  }
+  footer .rule{height:1px;background:var(--line);margin:0 0 18px;}
+  footer p{margin:0 0 4px;}
+  footer .fname{color:var(--ink-2);font-weight:700;font-size:13px;}
+
+  [hidden]{display:none !important;}
+
+  @media (max-width:560px){
+    body{font-size:15.5px;}
+    main{padding:0 16px 64px;}
+    .hero{padding:26px 0 4px;}
+    .cards{grid-template-columns:1fr;}
+    section{padding:20px 17px;border-radius:18px;}
+    h2{font-size:16.5px;}
+    section p, section li{font-size:14.6px;}
+    .topbar-inner{padding:10px 16px;}
+    .brand-sub{display:none;}
+    .lang button{padding:6px 11px;font-size:12px;}
+  }
+  @media print{
+    body{background:#fff;}
+    .topbar,.lang{display:none;}
+    section,.kcard{box-shadow:none;border-color:#DDD;page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><g transform="rotate(-35 16 16)"><rect x="5" y="11" width="22" height="10" rx="5" fill="#fff"/><path d="M16 11h6a5 5 0 0 1 0 10h-6z" fill="#D8F5F1"/></g></svg>
+      </span>
+      <span>
+        <span class="brand-name" data-brand>내 약통</span>
+        <span class="brand-sub" data-brand-sub>개인정보처리방침</span>
+      </span>
+    </div>
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" id="btn-ko" aria-pressed="true" onclick="setLang('ko')">한국어</button>
+      <button type="button" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ═══════════════════ 한국어 ═══════════════════ -->
+<div data-lang="ko">
+
+  <div class="hero">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>내 약통 개인정보처리방침</h1>
+    <p class="meta">
+      <span>시행일 <b>2026년 12월 16일</b></span>
+      <span>최종 개정일 <b>2026년 12월 16일</b></span>
+      <span>버전 <b>1.0</b></span>
+    </p>
+    <p class="lead">내 약통은 회원가입도, 개발자 서버도 없습니다. 입력하신 약과 복용 정보는 <strong>이용자의 기기 안에만</strong> 저장되며, 개발자는 그 내용을 볼 수 없습니다.</p>
+  </div>
+
+  <div class="cards">
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/><path d="M9 4v3M15 4v3" opacity=".35"/></svg></span>
+      <h3>서버로 보내지 않아요</h3>
+      <p>개발자가 운영하는 서버가 없고, 계정도 만들지 않습니다.</p>
+    </div>
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18.5h4"/></svg></span>
+      <h3>기기 안에만 저장</h3>
+      <p>약 목록·복용 시간표·알림·표시 설정은 폰 안에만 남습니다.</p>
+    </div>
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg></span>
+      <h3>광고·추적 없음</h3>
+      <p>광고 ID를 수집하지 않고, 사용 기록을 분석·추적하지 않습니다.</p>
+    </div>
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <h3>제3자 제공 없음</h3>
+      <p>이용자 정보를 팔거나 다른 회사에 넘기지 않습니다.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="num">01</span><h2>이 방침의 목적과 적용 범위</h2></div>
+    <p>「내 약통」(영문명 My Pillbox, 이하 “앱”)은 개인 개발자가 제작·배포하는 복약 관리 앱입니다. 이 개인정보처리방침은 앱이 <strong>어떤 정보를 기기에 저장하는지</strong>, 그리고 <strong>어떤 정보가 앱 밖으로 나가는지</strong>를 투명하게 알려 드리기 위해 작성되었습니다.</p>
+    <p>앱은 회원가입·로그인 절차가 없고, 개발자가 이용자의 정보를 보관하는 중앙 서버를 운영하지 않습니다. 따라서 개발자는 이용자가 앱에 입력한 내용을 열람할 수 없습니다.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">02</span><h2>앱이 기기에 저장하는 정보</h2></div>
+    <p>아래 정보는 앱 기능을 제공하기 위해 <strong>이용자의 기기 내부 저장 공간</strong>(iOS·Android 앱 전용 저장소)에만 저장되며, 개발자나 제3자의 서버로 전송되지 않습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>기기 내 저장 항목</caption>
+        <thead>
+          <tr><th scope="col">항목</th><th scope="col">내용</th><th scope="col">저장 위치</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="who">약·영양제 목록</td>
+            <td>이용자가 직접 입력하거나 검색해서 담은 약·영양제의 이름, 성분, 종류, 메모, 복용 시점<span class="sub">예: “아침 식후”, “취침 전”</span></td>
+            <td>기기 내부</td>
+          </tr>
+          <tr>
+            <td class="who">복용 시간표</td>
+            <td>아침·점심·저녁·취침 시간, 끼니별 복용 구분, 약마다 정한 복용 기간</td>
+            <td>기기 내부</td>
+          </tr>
+          <tr>
+            <td class="who">알림 설정</td>
+            <td>복용 알림 시각과 알림 켜짐·꺼짐 상태</td>
+            <td>기기 내부</td>
+          </tr>
+          <tr>
+            <td class="who">복용 체크 기록</td>
+            <td>오늘 어떤 약을 먹었는지 표시한 기록</td>
+            <td>기기 내부</td>
+          </tr>
+          <tr>
+            <td class="who">공공데이터 조회 결과</td>
+            <td>검색한 제품의 병용금기·효능군 중복·임부금기 등 참고 정보를 기기에 함께 저장해 두었다가 다시 조회하지 않고 보여 줍니다</td>
+            <td>기기 내부</td>
+          </tr>
+          <tr>
+            <td class="who">표시 설정</td>
+            <td>화면 테마(밝게·어둡게·시스템), 글자 크기</td>
+            <td>기기 내부</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <p>위 정보는 <strong>개인을 식별할 수 있는 정보가 아니며</strong>, 개발자는 이에 접근할 수 있는 권한이나 수단을 가지고 있지 않습니다. 앱을 삭제하면 기기 운영체제가 이 저장 공간을 함께 삭제합니다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">03</span><h2>앱이 수집하지 않는 정보</h2></div>
+    <p>앱은 다음 정보를 수집하거나 요구하지 않습니다.</p>
+    <ul>
+      <li class="no">이름, 생년월일, 성별, 전화번호, 이메일 주소, 주소 등 개인 식별 정보</li>
+      <li class="no">회원 계정 정보(아이디·비밀번호) 및 소셜 로그인 정보</li>
+      <li class="no">위치 정보(정확한 위치·대략적 위치 모두)</li>
+      <li class="no">연락처, 사진·동영상, 문자·통화 기록, 마이크·카메라</li>
+      <li class="no">광고 식별자(Android 광고 ID, iOS IDFA) 및 기기 식별자</li>
+      <li class="no">앱 사용 기록·분석 데이터, 오류 보고, 맞춤형 광고를 위한 프로파일링 정보</li>
+      <li class="no">건강 데이터 플랫폼(Apple 건강 앱, Google Fit 등) 연동 정보</li>
+    </ul>
+    <p>앱에는 광고, 사용자 분석, 추적, 결제, 소셜 로그인을 위한 제3자 소프트웨어(SDK)가 포함되어 있지 않습니다.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">04</span><h2>외부 서비스로 전송되는 정보 (제품 검색 시)</h2></div>
+    <p>앱은 약·영양제 정보를 검색할 때에 한해, <strong>검색창에 입력한 검색어(제품명)</strong> 또는 <strong>이미 담아 둔 제품의 품목기준코드</strong>를 아래 공공데이터 API로 보내 결과를 받아옵니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>이용되는 외부 공공데이터 API</caption>
+        <thead>
+          <tr><th scope="col">수신 기관</th><th scope="col">서비스</th><th scope="col">보내는 값</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="who">식품의약품안전처<br><span class="sub">공공데이터포털 apis.data.go.kr</span></td>
+            <td>의약품개요정보(e약은요), 의약품 제품 허가정보, DUR 품목정보</td>
+            <td>검색어(제품명) 또는 품목기준코드</td>
+          </tr>
+          <tr>
+            <td class="who">식품안전나라<br><span class="sub">openapi.foodsafetykorea.kr</span></td>
+            <td>건강기능식품 품목제조 신고사항</td>
+            <td>검색어(제품명)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>전송되는 값은 <strong>제품을 찾기 위한 검색어와 제품 코드뿐</strong>이며, 이름·연락처·기기 고유번호 등 개인을 식별할 수 있는 정보는 함께 보내지 않습니다.</li>
+      <li>검색은 이용자가 검색어를 입력했을 때만 일어나며, 검색하지 않으면 앱은 외부로 어떠한 요청도 보내지 않습니다. 앱에 기본으로 들어 있는 예시 목록만으로도 앱의 모든 기능을 사용할 수 있습니다.</li>
+      <li>모든 인터넷 통신과 마찬가지로, 요청 시점의 접속 IP·통신 일시·앱 종류 등 기술적 정보가 수신 기관의 서버에 기록될 수 있습니다. 이 정보는 해당 기관의 개인정보처리방침에 따라 처리되며, 개발자는 이를 수집하거나 보관하지 않습니다.</li>
+      <li>표시되는 의약품·건강기능식품 정보는 식품의약품안전처 등 공공기관이 공개한 자료를 그대로 인용한 것입니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">05</span><h2>기기 권한</h2></div>
+    <p>앱은 다음 권한만 사용하며, 각 권한은 필요한 기능을 켤 때 요청합니다.</p>
+    <ul>
+      <li><strong>알림</strong> — 복용 시간에 맞춰 로컬 알림을 표시하기 위해 사용합니다. <strong>선택 권한</strong>이며, 허용하지 않아도 약통·시간표·성분 확인 등 모든 기능을 사용할 수 있습니다(알림만 오지 않습니다).</li>
+    </ul>
+    <p>복용 알림은 <strong>이용자의 기기가 직접 예약하고 표시</strong>하는 로컬 알림입니다. 푸시 알림 서버를 사용하지 않으며, 알림을 위해 외부로 전송되는 정보는 없습니다. 알림은 기기의 설정 또는 앱 안의 알림 설정에서 언제든 끌 수 있습니다.</p>
+    <div class="note">
+      <p>앱은 위치, 연락처, 사진, 마이크, 카메라 권한을 요청하지 않습니다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">06</span><h2>제3자 제공·처리위탁·국외 이전</h2></div>
+    <p>앱은 이용자의 개인정보를 <strong>제3자에게 제공하지 않습니다.</strong> 판매·대여·공유·처리위탁을 하지 않으며, 개인정보를 국외로 이전하지 않습니다.</p>
+    <p>다만 향후 앱에 광고나 제휴(어필리에이트) 링크를 도입하는 경우에는, 도입 전에 이 방침을 개정하여 <strong>수집 항목·이용 목적·제공받는 자</strong>를 미리 알리고 시행일을 명시합니다. 광고 식별자를 사용하게 되는 경우에는 iOS의 앱 추적 투명성(ATT) 안내와 Android의 광고 ID 안내를 포함해 <strong>별도의 동의</strong>를 받은 뒤에만 사용합니다.</p>
+    <div class="warn">
+      <p>현재 버전(1.0)에는 광고, 제휴 링크, 인앱 결제가 포함되어 있지 않습니다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">07</span><h2>보관 기간과 파기</h2></div>
+    <ul>
+      <li>기기에 저장된 정보는 <strong>이용자가 지우거나 앱을 삭제할 때까지</strong> 기기에 남아 있습니다.</li>
+      <li>앱의 설정 화면에서 <strong>‘내 약통 비우기’</strong>를 누르면 담은 약·영양제, 직접 입력한 항목, 복용 체크와 복용 기간 기록, 병용금기 조회 결과가 <strong>즉시 삭제</strong>됩니다(화면 표시 설정은 유지).</li>
+      <li>앱을 삭제하면 기기 운영체제가 앱의 저장 공간을 함께 삭제합니다. 개발자는 별도 사본을 보관하지 않으므로, <strong>삭제와 동시에 파기</strong>됩니다.</li>
+      <li>개발자가 보관하는 개인정보가 없으므로 별도의 보관 기간을 두지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">08</span><h2>이용자의 권리와 행사 방법</h2></div>
+    <ul>
+      <li>모든 정보가 기기 안에 있으므로, 이용자는 앱 안에서 <strong>직접 열람·수정·삭제</strong>할 수 있습니다. 별도로 요청하거나 승인을 기다릴 절차가 없습니다.</li>
+      <li>알림 권한은 기기 설정에서 언제든지 철회할 수 있습니다.</li>
+      <li>앱을 삭제하면 저장된 모든 정보가 함께 삭제됩니다.</li>
+      <li>그 밖에 궁금한 점이나 정보 삭제·정정 요청은 아래 문의처로 알려 주시면 성실히 안내해 드립니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">09</span><h2>아동의 개인정보</h2></div>
+    <p>앱은 만 14세 미만 아동을 주된 이용 대상으로 하지 않으며, 아동으로부터 개인정보를 수집하지 않습니다. 앱은 계정도 서버도 없이 기기 안에서만 동작하므로 아동의 개인정보가 개발자에게 전달되는 경로가 없습니다.</p>
+    <p>보호자께서 아동의 기기에서 앱을 사용하고 계시며 저장된 정보를 지우고 싶으시다면, 앱 설정의 ‘내 약통 비우기’ 또는 앱 삭제로 바로 삭제하실 수 있습니다.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">10</span><h2>의료 정보에 관한 고지</h2></div>
+    <p>앱은 일반적인 건강·복약 참고 정보를 제공하는 <strong>비의료 건강관리 서비스</strong>이며, 의학적 진단·치료·처방·투약 지도를 대신하지 않습니다.</p>
+    <p>복용 중인 약의 변경·병용·중단 여부, 질환에 대한 상담은 반드시 의사 또는 약사와 상의해 주세요. 응급 상황이나 이상 반응이 있으면 즉시 의료기관을 방문하시기 바랍니다.</p>
+    <p>앱이 보여 주는 성분·효능·주의사항은 공공데이터를 바탕으로 한 참고 자료이며, 실제 제품의 성분과 허가사항은 제품 포장과 식품의약품안전처 허가 정보를 확인해 주세요.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">11</span><h2>방침의 변경</h2></div>
+    <ul>
+      <li>법령이나 앱 기능의 변경에 따라 이 방침을 개정할 수 있습니다.</li>
+      <li>개정 시에는 <strong>변경 내용과 시행일을 이 페이지에 게시</strong>하고, 중요한 변경(수집 항목·이용 목적·제3자 제공의 변경 등)은 시행 전에 앱 안에서도 알려 드립니다.</li>
+      <li>개정 이력은 이 페이지 하단의 시행일·버전으로 확인하실 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">12</span><h2>문의처</h2></div>
+    <p>개인정보 처리에 관해 궁금한 점, 정보 삭제·정정 요청, 오류 신고는 아래로 연락해 주세요.</p>
+    <div class="contact">
+      <!-- [CONTACT_EMAIL] 문의 이메일을 표시하려면 아래 링크의 href 를 mailto:주소 로 바꾸고
+           <span> 안의 문구를 실제 주소로 바꾼 뒤 주석을 해제하세요. (README의 '문의 이메일 넣기' 참고)
+      <a href="mailto:CONTACT_EMAIL">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+        <span>이메일 문의</span>
+      </a>
+      -->
+      <a href="https://github.com/choisk7849-byte/my-pillbox-privacy/issues" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-2.8 17.5c.4.1.6-.2.6-.5v-1.7c-2.3.5-2.8-1.1-2.8-1.1-.4-1-1-1.3-1-1.3-.8-.5 0-.5 0-.5.9.1 1.4.9 1.4.9.8 1.4 2.1 1 2.6.8.1-.6.3-1 .6-1.3-2-.2-4-1-4-4.4 0-1 .3-1.8.9-2.4-.1-.2-.4-1.1.1-2.3 0 0 .7-.2 2.4.9a8.2 8.2 0 0 1 4.4 0c1.7-1.1 2.4-.9 2.4-.9.5 1.2.2 2.1.1 2.3.6.6.9 1.4.9 2.4 0 3.4-2 4.2-4 4.4.4.3.6.9.6 1.8v2.4c0 .3.2.6.7.5A9 9 0 0 0 12 3z"/></svg>
+        GitHub 저장소 문의
+      </a>
+      <a href="https://github.com/choisk7849-byte/my-pillbox-privacy" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 0 4 23z"/><path d="M4 5.5V21"/></svg>
+        정책 문서 저장소
+      </a>
+    </div>
+    <p style="margin-top:14px;font-size:13.5px;color:var(--muted);">개발자: 내 약통 개발자 · 앱 패키지명 <span style="word-break:break-all;">com.chsg.mypillbox</span></p>
+  </section>
+
+  <p style="margin:22px 4px 0;font-size:12.5px;color:var(--muted);text-align:center;">이 방침은 2026년 12월 16일부터 시행합니다.</p>
+</div>
+
+<!-- ═══════════════════ English ═══════════════════ -->
+<div data-lang="en" hidden>
+
+  <div class="hero">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>My Pillbox Privacy Policy</h1>
+    <p class="meta">
+      <span>Effective <b>December 16, 2026</b></span>
+      <span>Last updated <b>December 16, 2026</b></span>
+      <span>Version <b>1.0</b></span>
+    </p>
+    <p class="lead">My Pillbox has no sign-up and no developer server. The medicines and schedules you enter stay <strong>only on your device</strong> — the developer cannot see them.</p>
+  </div>
+
+  <div class="cards">
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/><path d="M9 4v3M15 4v3" opacity=".35"/></svg></span>
+      <h3>Nothing sent to a server</h3>
+      <p>There is no developer-run server and no account to create.</p>
+    </div>
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18.5h4"/></svg></span>
+      <h3>Stored on your device</h3>
+      <p>Your pill list, schedule, reminders and display settings stay in your phone.</p>
+    </div>
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg></span>
+      <h3>No ads, no tracking</h3>
+      <p>No advertising ID is collected and no usage is analysed or tracked.</p>
+    </div>
+    <div class="kcard">
+      <span class="kicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17857D" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <h3>No third-party sharing</h3>
+      <p>Your information is never sold or handed to another company.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="num">01</span><h2>Purpose and scope</h2></div>
+    <p>My Pillbox (the “App”) is a medication-management app built and published by an individual developer. This Privacy Policy explains plainly <strong>what the App stores on your device</strong> and <strong>what leaves the App</strong>.</p>
+    <p>The App has no sign-up or sign-in, and the developer does not operate a central server that holds user data. The developer therefore cannot read anything you enter in the App.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">02</span><h2>Information the App stores on your device</h2></div>
+    <p>The data below is stored <strong>only in your device’s private app storage</strong> (iOS/Android app storage) to run the App’s features. It is not sent to the developer or to any third party’s server.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Data stored on the device</caption>
+        <thead>
+          <tr><th scope="col">Item</th><th scope="col">Contents</th><th scope="col">Location</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="who">Pill &amp; supplement list</td>
+            <td>Name, ingredients, type, memo and intake timing of the medicines or supplements you add by typing or searching<span class="sub">e.g. “after breakfast”, “before bed”</span></td>
+            <td>On device</td>
+          </tr>
+          <tr>
+            <td class="who">Dose schedule</td>
+            <td>Your breakfast, lunch, dinner and bedtime times, meal-phase settings, and the duration set for each medicine</td>
+            <td>On device</td>
+          </tr>
+          <tr>
+            <td class="who">Reminder settings</td>
+            <td>Reminder times and whether each reminder is on or off</td>
+            <td>On device</td>
+          </tr>
+          <tr>
+            <td class="who">Taken-dose log</td>
+            <td>Marks for which medicines you took today</td>
+            <td>On device</td>
+          </tr>
+          <tr>
+            <td class="who">Public-data lookup results</td>
+            <td>Reference information retrieved for a searched product (drug interactions, duplicate-efficacy, pregnancy warnings), kept on the device so it can be shown again without a new request</td>
+            <td>On device</td>
+          </tr>
+          <tr>
+            <td class="who">Display settings</td>
+            <td>Theme (light, dark, system) and text size</td>
+            <td>On device</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <p>None of this data identifies you personally, and the developer has no access to it. If you delete the App, your device’s operating system deletes this storage with it.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">03</span><h2>Information the App does not collect</h2></div>
+    <p>The App does not collect or request any of the following.</p>
+    <ul>
+      <li class="no">Personal identifiers such as name, date of birth, sex, phone number, email address or postal address</li>
+      <li class="no">Account credentials or social sign-in information</li>
+      <li class="no">Location data (precise or approximate)</li>
+      <li class="no">Contacts, photos or videos, messages or call logs, microphone or camera</li>
+      <li class="no">Advertising identifiers (Android Advertising ID, iOS IDFA) or device identifiers</li>
+      <li class="no">App usage or analytics data, crash reports, or profiling for targeted advertising</li>
+      <li class="no">Health-platform data (Apple Health, Google Fit, etc.)</li>
+    </ul>
+    <p>The App contains no third-party SDKs for advertising, analytics, tracking, payments or social login.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">04</span><h2>Information sent to external services (product search only)</h2></div>
+    <p>Only when you search for a medicine or supplement, the App sends <strong>the search term you typed (a product name)</strong> or <strong>the item code of a product already in your pillbox</strong> to the public-data APIs below, and receives the result.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Public-data APIs used</caption>
+        <thead>
+          <tr><th scope="col">Recipient</th><th scope="col">Service</th><th scope="col">Values sent</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="who">Ministry of Food and Drug Safety (MFDS)<br><span class="sub">Korea Public Data Portal, apis.data.go.kr</span></td>
+            <td>Easy-drug information, drug product approval information, DUR item information</td>
+            <td>Search term (product name) or item code</td>
+          </tr>
+          <tr>
+            <td class="who">Food Safety Korea<br><span class="sub">openapi.foodsafetykorea.kr</span></td>
+            <td>Health-functional-food manufacturing reports</td>
+            <td>Search term (product name)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>The only values sent are <strong>a product search term and a product code</strong>. No name, contact detail, device identifier or other information that could identify you is sent with them.</li>
+      <li>Requests happen only when you enter a search term. If you never search, the App sends nothing outside your device; the built-in example list is enough to use every feature.</li>
+      <li>As with any internet communication, technical information such as the connection IP address, time and app type may be recorded on the recipient’s server. That information is handled under the recipient’s own privacy policy; the developer does not collect or keep it.</li>
+      <li>Medicine and supplement information shown in the App quotes public materials published by MFDS and similar public institutions.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">05</span><h2>Device permissions</h2></div>
+    <p>The App uses only the permission below, and requests it when you turn on the related feature.</p>
+    <ul>
+      <li><strong>Notifications</strong> — used to show local reminders at your dose times. This is an <strong>optional</strong> permission; if you decline, you can still use the pillbox, schedule and ingredient checks (you simply receive no reminders).</li>
+    </ul>
+    <p>Dose reminders are <strong>local notifications scheduled and displayed by your own device</strong>. No push server is used and no data is sent anywhere for reminders. You can turn reminders off at any time in your device settings or in the App’s reminder settings.</p>
+    <div class="note">
+      <p>The App does not request location, contacts, photos, microphone or camera permissions.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">06</span><h2>Third-party sharing, outsourcing and cross-border transfer</h2></div>
+    <p>The App does <strong>not provide your personal information to third parties</strong>. It does not sell, rent, share or outsource it, and does not transfer personal information across borders.</p>
+    <p>If advertising or affiliate links are added to the App in the future, this Policy will be revised beforehand to state the categories collected, the purpose and the recipients, together with an effective date. Any use of advertising identifiers will come only after <strong>separate consent</strong>, including Apple’s App Tracking Transparency (ATT) prompt on iOS and the advertising-ID notice on Android.</p>
+    <div class="warn">
+      <p>The current version (1.0) contains no advertising, affiliate links or in-app purchases.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">07</span><h2>Retention and deletion</h2></div>
+    <ul>
+      <li>Data on your device remains there <strong>until you clear it or delete the App</strong>.</li>
+      <li>In the App’s settings, <strong>“Clear my pillbox”</strong> immediately deletes the medicines and supplements you added, your own entries, taken-dose and duration records, and stored interaction lookup results (display settings are kept).</li>
+      <li>If you delete the App, your device’s operating system removes its storage as well. The developer keeps no copy, so the data is <strong>destroyed at the same moment</strong>.</li>
+      <li>Because the developer holds no personal information, there is no separate retention period.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">08</span><h2>Your rights and how to exercise them</h2></div>
+    <ul>
+      <li>All data lives on your device, so you can <strong>view, edit and delete it directly</strong> in the App — no request or approval step is needed.</li>
+      <li>You can withdraw the notification permission at any time in your device settings.</li>
+      <li>Deleting the App deletes all stored data with it.</li>
+      <li>For any other question, or to request deletion or correction, contact us at the address below.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">09</span><h2>Children’s privacy</h2></div>
+    <p>The App is not primarily directed to children under 14 and does not collect personal information from children. Because the App runs only on the device with no account and no server, there is no path by which a child’s personal information reaches the developer.</p>
+    <p>If you are a guardian using the App on a child’s device and wish to remove stored data, you can do so immediately with “Clear my pillbox” in settings or by deleting the App.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">10</span><h2>Medical disclaimer</h2></div>
+    <p>The App is a <strong>non-medical health-management service</strong> offering general health and medication reference information. It does not replace medical diagnosis, treatment, prescribing or medication guidance.</p>
+    <p>Always consult a doctor or pharmacist about changing, combining or stopping any medicine, and about any condition. In an emergency or if you experience an adverse reaction, seek medical care immediately.</p>
+    <p>Ingredient, efficacy and precaution information shown in the App is reference material based on public data; check the product packaging and the MFDS approval information for the actual product.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">11</span><h2>Changes to this Policy</h2></div>
+    <ul>
+      <li>This Policy may be revised as laws change or as the App’s features change.</li>
+      <li>Revisions will be <strong>posted on this page with the changes and the effective date</strong>; material changes (categories collected, purposes, third-party sharing) will also be announced in the App before they take effect.</li>
+      <li>The effective date and version at the bottom of this page show the current revision.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="num">12</span><h2>Contact</h2></div>
+    <p>For questions about privacy, requests to delete or correct data, or bug reports, please contact us.</p>
+    <div class="contact">
+      <a href="https://github.com/choisk7849-byte/my-pillbox-privacy/issues" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-2.8 17.5c.4.1.6-.2.6-.5v-1.7c-2.3.5-2.8-1.1-2.8-1.1-.4-1-1-1.3-1-1.3-.8-.5 0-.5 0-.5.9.1 1.4.9 1.4.9.8 1.4 2.1 1 2.6.8.1-.6.3-1 .6-1.3-2-.2-4-1-4-4.4 0-1 .3-1.8.9-2.4-.1-.2-.4-1.1.1-2.3 0 0 .7-.2 2.4.9a8.2 8.2 0 0 1 4.4 0c1.7-1.1 2.4-.9 2.4-.9.5 1.2.2 2.1.1 2.3.6.6.9 1.4.9 2.4 0 3.4-2 4.2-4 4.4.4.3.6.9.6 1.8v2.4c0 .3.2.6.7.5A9 9 0 0 0 12 3z"/></svg>
+        GitHub issues
+      </a>
+      <a href="https://github.com/choisk7849-byte/my-pillbox-privacy" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 0 4 23z"/><path d="M4 5.5V21"/></svg>
+        Policy repository
+      </a>
+    </div>
+    <p style="margin-top:14px;font-size:13.5px;color:var(--muted);">Developer: My Pillbox · App package <span style="word-break:break-all;">com.chsg.mypillbox</span></p>
+  </section>
+
+  <p style="margin:22px 4px 0;font-size:12.5px;color:var(--muted);text-align:center;">This Policy is effective from December 16, 2026.</p>
+</div>
+
+</main>
+
+<footer>
+  <div class="rule"></div>
+  <p class="fname" data-brand-footer>내 약통 · My Pillbox</p>
+  <p>개인정보처리방침 v1.0 · 시행일 2026. 12. 16. · Privacy Policy v1.0 · Effective Dec 16, 2026</p>
+  <p>© 2026 My Pillbox. All rights reserved.</p>
+</footer>
+
+<script>
+(function () {
+  var TITLES = {
+    ko: '내 약통 개인정보처리방침 · My Pillbox Privacy Policy',
+    en: 'My Pillbox Privacy Policy · 내 약통 개인정보처리방침'
+  };
+  var BRAND = {
+    ko: ['내 약통', '개인정보처리방침'],
+    en: ['My Pillbox', 'Privacy Policy']
+  };
+
+  function setLang(lang) {
+    if (lang !== 'ko' && lang !== 'en') lang = 'ko';
+    document.documentElement.lang = lang;
+    document.title = TITLES[lang];
+
+    var blocks = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < blocks.length; i++) {
+      var el = blocks[i];
+      if (el.getAttribute('data-lang') === lang) el.removeAttribute('hidden');
+      else el.setAttribute('hidden', '');
+    }
+
+    var names = document.querySelectorAll('[data-brand]');
+    for (var j = 0; j < names.length; j++) names[j].textContent = BRAND[lang][0];
+    var subs = document.querySelectorAll('[data-brand-sub]');
+    for (var k = 0; k < subs.length; k++) subs[k].textContent = BRAND[lang][1];
+
+    var btnKo = document.getElementById('btn-ko');
+    var btnEn = document.getElementById('btn-en');
+    if (btnKo && btnEn) {
+      btnKo.setAttribute('aria-pressed', String(lang === 'ko'));
+      btnEn.setAttribute('aria-pressed', String(lang === 'en'));
+    }
+  }
+
+  window.setLang = setLang;
+
+  // 기본 표시 언어는 한국어이며, 상단 버튼으로 영어와 즉시 전환됩니다.
+  setLang(document.documentElement.lang === 'en' ? 'en' : 'ko');
+})();
+</script>
+</body>
+</html>
